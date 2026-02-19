@@ -13,6 +13,9 @@
 // - Using a direct variable assignment instead of JSX prop
 //
 // reproduce with: `npm install && npx tsc --noEmit && npx tsgo --noEmit`
+//
+// If you downgrade to `"@typescript/native-preview": "7.0.0-dev.20260217.1"` in the
+// package.json, it does not emit a tsgo violation anymore.
 
 import { Formik } from 'formik';
 import { type SWRMutationResponse } from 'swr/mutation';
